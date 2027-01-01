@@ -9,7 +9,7 @@ I started in computer vision, training and optimising detection models. Now I bu
 ### 🚀 What I'm building
 
 - **[Deepaarogya AI](https://www.deepaarogya.com/)**: hospital software for Indian clinics and hospitals, covering OPD, IPD, pharmacy, billing and ABDM-ready patient records. It turns a doctor's speech into clinical notes and prescriptions in 22 languages. Incubated at IIT Madras and IIT Roorkee.
-- **[SugarAI](https://www.skytecho.com/)**: an AI operating system for sugar factories, from my company Sky Techno. It connects farmers, harvest and transport contractors, and factory teams.
+- **[SugarAI](https://www.skytecho.com/)**: an AI operating system for sugar factories, It connects farmers, harvest and transport contractors, and factory teams.
 - **FieldTrack AI**: a field staff app that handles attendance and counts work crews from photos using YOLO.
 
 ### 🌍 Open source
